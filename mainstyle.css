@@ -1,0 +1,54 @@
+/* GLOBAL CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* fonts */
+@font-face {
+    font-family: 'Roboto';
+    src: url(fonts/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+
+/* colors */
+:root {
+    --background-color: #1F2937;
+    --logo-and-HeroMaintext-color: #F9FAF8;
+    --links-Andsubtext-quoteBackground-color: #E5E7EB;
+    --btn-background-color: #3882F6;
+    --heading-color: #1F2937;
+}
+
+header,
+.herosection,
+footer {
+    background-color: var(--background-color);
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    color: var(--links-Andsubtext-quoteBackground-color);
+
+}
+
+.navbar {
+    display: flex;
+    gap: 29px;
+    list-style: none;
+}
+
+a {
+    color: var(--links-Andsubtext-quoteBackground-color);
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+        color: red;
+    }
+}
