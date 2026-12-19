@@ -11,6 +11,11 @@
     src: url(fonts/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
 }
 
+h1,
+p,
+a {
+    font-family: 'Roboto';
+}
 
 /* colors */
 :root {
@@ -29,6 +34,9 @@ footer {
 
 
 
+
+
+/* header and nav bar */
 header {
     display: flex;
     justify-content: space-around;
@@ -46,9 +54,43 @@ header {
 a {
     color: var(--links-Andsubtext-quoteBackground-color);
     text-decoration: none;
+    padding: 10px;
 
     &:hover,
     &:focus {
         color: red;
+    }
+}
+
+/* hero section */
+.herosection {
+    display: flex;
+    padding: 25px;
+}
+
+.heroimg img {
+    max-width: 100%;
+    padding: 25px;
+}
+
+.heroleftside {
+    display: flex;
+    justify-content: center;
+    flex-flow: column;
+    gap: 1.5em;
+    padding: 24px;
+    color: var(--logo-and-HeroMaintext-color);
+
+    & p {
+        color: var(--links-Andsubtext-quoteBackground-color);
+    }
+
+    & a {
+        display: block;
+        align-self: flex-start;
+        background-color: var(--btn-background-color);
+        border-radius: 10px;
+        padding: 5px 15px;
+
     }
 }
