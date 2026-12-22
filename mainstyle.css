@@ -200,3 +200,25 @@ section:nth-of-type(2) {
 
 
 /* Review Section */
+.review {
+    background-color: var(--links-Andsubtext-quoteBackground-color);
+    font-size: 36px;
+    color: #1F2937;
+    padding: 50px;
+
+    & figure {
+        padding: 100px;
+    }
+
+    & figure blockquote p {
+        text-align: center;
+
+
+    }
+
+    & figure figcaption {
+        text-align: end;
+        /* padding: 15px; */
+    }
+
+}
